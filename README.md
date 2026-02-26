@@ -2,7 +2,7 @@
 
 Example scripts for integrating **Mem0** with three different vector storage backends.
 
-Companion code for the Medium article: *"Giving Your AI a Brain: Long-Term Memory for RAG Apps with Mem0"*
+Companion code for the Medium article: *"Giving Your AI a Brain: Long-Term Memory for RAG Apps with Mem0"* [Link Text](https://medium.com/@axithchoudhary18/giving-your-ai-a-brain-long-term-memory-for-rag-apps-with-mem0-acb85f5f9c39)
 
 ---
 
