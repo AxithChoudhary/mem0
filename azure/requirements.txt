@@ -1,0 +1,5 @@
+mem0ai
+openai
+azure-search-documents
+python-dotenv
+requests

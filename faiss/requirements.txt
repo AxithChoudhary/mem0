@@ -1,0 +1,4 @@
+mem0ai
+openai
+faiss-cpu
+python-dotenv
